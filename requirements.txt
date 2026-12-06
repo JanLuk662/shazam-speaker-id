@@ -1,0 +1,12 @@
+speechbrain>=1.0.0
+torch
+torchaudio
+gradio>=4.0.0
+scikit-learn
+numpy
+scipy
+soundfile
+librosa
+datasets
+matplotlib
+seaborn
