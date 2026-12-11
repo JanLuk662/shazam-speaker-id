@@ -10,3 +10,4 @@ librosa
 datasets
 matplotlib
 seaborn
+wespeaker
