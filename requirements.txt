@@ -10,6 +10,6 @@ librosa
 datasets
 matplotlib
 seaborn
-wespeaker
+git+https://github.com/wenet-e2e/wespeaker.git
 plotly
 onnxruntime
