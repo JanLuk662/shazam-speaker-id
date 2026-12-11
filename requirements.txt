@@ -11,3 +11,5 @@ datasets
 matplotlib
 seaborn
 wespeaker
+plotly
+onnxruntime
