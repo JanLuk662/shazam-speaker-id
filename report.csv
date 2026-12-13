@@ -1,0 +1,600 @@
+osoba,status,plik_lub_powod,url,start_s
+Robert Lewandowski,FAIL,brak wspólnego głosu (0.16)
+Robert Makłowicz,OK,data\Robert_Maklowicz\Robert_Maklowicz_1.wav,https://www.youtube.com/watch?v=C-UiR9yNAfM,580.0
+Robert Makłowicz,OK,data\Robert_Maklowicz\Robert_Maklowicz_2.wav,https://www.youtube.com/watch?v=C-UiR9yNAfM,300.0
+Robert Makłowicz,OK,data\Robert_Maklowicz\Robert_Maklowicz_3.wav,https://www.youtube.com/watch?v=paoIYf9WOZQ,420.0
+Robert Makłowicz,OK,data\Robert_Maklowicz\Robert_Maklowicz_4.wav,https://www.youtube.com/watch?v=paoIYf9WOZQ,360.0
+Robert Makłowicz,OK,data_test\Robert_Maklowicz\Robert_Maklowicz_test.wav,https://www.youtube.com/watch?v=faWTarv8UV0,200.0
+Wojciech Mann,OK,data\Wojciech_Mann\Wojciech_Mann_1.wav,https://www.youtube.com/watch?v=IM9Ngj8Qa88,470.0
+Wojciech Mann,OK,data\Wojciech_Mann\Wojciech_Mann_2.wav,https://www.youtube.com/watch?v=IM9Ngj8Qa88,380.0
+Wojciech Mann,OK,data\Wojciech_Mann\Wojciech_Mann_3.wav,https://www.youtube.com/watch?v=Wi-PINr_No8,500.0
+Wojciech Mann,OK,data\Wojciech_Mann\Wojciech_Mann_4.wav,https://www.youtube.com/watch?v=Wi-PINr_No8,320.0
+Wojciech Mann,OK,data_test\Wojciech_Mann\Wojciech_Mann_test.wav,https://www.youtube.com/watch?v=vaQGaau29_w,460.0
+Adele,FAIL,film 0: za mało pasujących okien
+Arnold Schwarzenegger,OK,data\Arnold_Schwarzenegger\Arnold_Schwarzenegger_1.wav,https://www.youtube.com/watch?v=nAt0WSzHtOo,330.0
+Arnold Schwarzenegger,OK,data\Arnold_Schwarzenegger\Arnold_Schwarzenegger_2.wav,https://www.youtube.com/watch?v=nAt0WSzHtOo,410.0
+Arnold Schwarzenegger,OK,data\Arnold_Schwarzenegger\Arnold_Schwarzenegger_3.wav,https://www.youtube.com/watch?v=bA_2AgU05L4,510.0
+Arnold Schwarzenegger,OK,data\Arnold_Schwarzenegger\Arnold_Schwarzenegger_4.wav,https://www.youtube.com/watch?v=bA_2AgU05L4,120.0
+Arnold Schwarzenegger,OK,data_test\Arnold_Schwarzenegger\Arnold_Schwarzenegger_test.wav,https://www.youtube.com/watch?v=glw3QUKGRG0,550.0
+Barack Obama,OK,data\Barack_Obama\Barack_Obama_1.wav,https://www.youtube.com/watch?v=3dZ2sYvpjCg,300.0
+Barack Obama,OK,data\Barack_Obama\Barack_Obama_2.wav,https://www.youtube.com/watch?v=3dZ2sYvpjCg,200.0
+Barack Obama,OK,data\Barack_Obama\Barack_Obama_3.wav,https://www.youtube.com/watch?v=sfoz-3Pd8pg,140.0
+Barack Obama,OK,data\Barack_Obama\Barack_Obama_4.wav,https://www.youtube.com/watch?v=sfoz-3Pd8pg,530.0
+Barack Obama,OK,data_test\Barack_Obama\Barack_Obama_test.wav,https://www.youtube.com/watch?v=roeCPfAv28c,100.0
+Brad Pitt,FAIL,brak wspólnego głosu (0.29)
+Cezary Pazura,OK,data\Cezary_Pazura\Cezary_Pazura_1.wav,https://www.youtube.com/watch?v=QtOqDPF-33o,530.0
+Cezary Pazura,OK,data\Cezary_Pazura\Cezary_Pazura_2.wav,https://www.youtube.com/watch?v=QtOqDPF-33o,560.0
+Cezary Pazura,OK,data\Cezary_Pazura\Cezary_Pazura_3.wav,https://www.youtube.com/watch?v=2J1U_WHF0B8,430.0
+Cezary Pazura,OK,data\Cezary_Pazura\Cezary_Pazura_4.wav,https://www.youtube.com/watch?v=2J1U_WHF0B8,380.0
+Cezary Pazura,OK,data_test\Cezary_Pazura\Cezary_Pazura_test.wav,https://www.youtube.com/watch?v=yD0OxweIZSU,320.0
+Dorota Wellman,OK,data\Dorota_Wellman\Dorota_Wellman_1.wav,https://www.youtube.com/watch?v=JCEvUbWjwVs,530.0
+Dorota Wellman,OK,data\Dorota_Wellman\Dorota_Wellman_2.wav,https://www.youtube.com/watch?v=JCEvUbWjwVs,20.0
+Dorota Wellman,OK,data\Dorota_Wellman\Dorota_Wellman_3.wav,https://www.youtube.com/watch?v=6lE0YZoIXh4,30.0
+Dorota Wellman,OK,data\Dorota_Wellman\Dorota_Wellman_4.wav,https://www.youtube.com/watch?v=6lE0YZoIXh4,290.0
+Dorota Wellman,OK,data_test\Dorota_Wellman\Dorota_Wellman_test.wav,https://www.youtube.com/watch?v=dCJMLuHcr_M,10.0
+Emma Watson,FAIL,tylko 1 źródeł
+Krystyna Czubówna,OK,data\Krystyna_Czubowna\Krystyna_Czubowna_1.wav,https://www.youtube.com/watch?v=VClEN3TgVAU,430.0
+Krystyna Czubówna,OK,data\Krystyna_Czubowna\Krystyna_Czubowna_2.wav,https://www.youtube.com/watch?v=VClEN3TgVAU,90.0
+Krystyna Czubówna,OK,data\Krystyna_Czubowna\Krystyna_Czubowna_3.wav,https://www.youtube.com/watch?v=B-wZB0-Q_IA,330.0
+Krystyna Czubówna,OK,data\Krystyna_Czubowna\Krystyna_Czubowna_4.wav,https://www.youtube.com/watch?v=B-wZB0-Q_IA,570.0
+Krystyna Czubówna,OK,data_test\Krystyna_Czubowna\Krystyna_Czubowna_test.wav,https://www.youtube.com/watch?v=aN6fA3-GtkI,550.0
+Kuba Wojewódzki,OK,data\Kuba_Wojewodzki\Kuba_Wojewodzki_1.wav,https://www.youtube.com/watch?v=fnDIADzmPpU,310.0
+Kuba Wojewódzki,OK,data\Kuba_Wojewodzki\Kuba_Wojewodzki_2.wav,https://www.youtube.com/watch?v=fnDIADzmPpU,80.0
+Kuba Wojewódzki,OK,data\Kuba_Wojewodzki\Kuba_Wojewodzki_3.wav,https://www.youtube.com/watch?v=3cTXHNw_jK4,190.0
+Kuba Wojewódzki,OK,data\Kuba_Wojewodzki\Kuba_Wojewodzki_4.wav,https://www.youtube.com/watch?v=3cTXHNw_jK4,240.0
+Kuba Wojewódzki,OK,data_test\Kuba_Wojewodzki\Kuba_Wojewodzki_test.wav,https://www.youtube.com/watch?v=yaqrPszcskc,120.0
+Magda Gessler,OK,data\Magda_Gessler\Magda_Gessler_1.wav,https://www.youtube.com/watch?v=o3xb7oKlH4g,530.0
+Magda Gessler,OK,data\Magda_Gessler\Magda_Gessler_2.wav,https://www.youtube.com/watch?v=o3xb7oKlH4g,30.0
+Magda Gessler,OK,data\Magda_Gessler\Magda_Gessler_3.wav,https://www.youtube.com/watch?v=oxYCUc8ZrYU,120.0
+Magda Gessler,OK,data\Magda_Gessler\Magda_Gessler_4.wav,https://www.youtube.com/watch?v=oxYCUc8ZrYU,220.0
+Magda Gessler,OK,data_test\Magda_Gessler\Magda_Gessler_test.wav,https://www.youtube.com/watch?v=oHoHk65gXHQ,540.0
+Martyna Wojciechowska,OK,data\Martyna_Wojciechowska\Martyna_Wojciechowska_1.wav,https://www.youtube.com/watch?v=8gRvyXFm1-M,330.0
+Martyna Wojciechowska,OK,data\Martyna_Wojciechowska\Martyna_Wojciechowska_2.wav,https://www.youtube.com/watch?v=8gRvyXFm1-M,450.0
+Martyna Wojciechowska,OK,data\Martyna_Wojciechowska\Martyna_Wojciechowska_3.wav,https://www.youtube.com/watch?v=_7OqYXCKttc,150.0
+Martyna Wojciechowska,OK,data\Martyna_Wojciechowska\Martyna_Wojciechowska_4.wav,https://www.youtube.com/watch?v=_7OqYXCKttc,50.0
+Martyna Wojciechowska,OK,data_test\Martyna_Wojciechowska\Martyna_Wojciechowska_test.wav,https://www.youtube.com/watch?v=r997UnnYBsM,150.0
+Meryl Streep,FAIL,tylko 1 źródeł
+Morgan Freeman,FAIL,film 0: za mało pasujących okien
+Robert Lewandowski,OK,data\Robert_Lewandowski\Robert_Lewandowski_1.wav,https://www.youtube.com/watch?v=_JzsiYjPOmQ,470.0
+Robert Lewandowski,OK,data\Robert_Lewandowski\Robert_Lewandowski_2.wav,https://www.youtube.com/watch?v=_JzsiYjPOmQ,490.0
+Robert Lewandowski,OK,data\Robert_Lewandowski\Robert_Lewandowski_3.wav,https://www.youtube.com/watch?v=Pv5G12DbEJQ,160.0
+Robert Lewandowski,OK,data\Robert_Lewandowski\Robert_Lewandowski_4.wav,https://www.youtube.com/watch?v=Pv5G12DbEJQ,140.0
+Robert Lewandowski,OK,data_test\Robert_Lewandowski\Robert_Lewandowski_test.wav,https://www.youtube.com/watch?v=3BsDZ14P9vo,230.0
+Bogusław Linda,FAIL,brak wspólnego głosu (0.37)
+Janusz Gajos,FAIL,tylko 1 użytecznych filmów
+Jerzy Stuhr,FAIL,tylko 1 źródeł
+Maciej Stuhr,FAIL,tylko 0 użytecznych filmów
+Tomasz Kot,FAIL,tylko 0 użytecznych filmów
+Piotr Adamczyk,FAIL,tylko 0 użytecznych filmów
+Borys Szyc,FAIL,tylko 0 użytecznych filmów
+Marcin Dorociński,FAIL,tylko 0 użytecznych filmów
+Andrzej Grabowski,FAIL,tylko 0 użytecznych filmów
+Michał Żebrowski,FAIL,tylko 0 użytecznych filmów
+Olaf Lubaszenko,FAIL,tylko 0 użytecznych filmów
+Arkadiusz Jakubik,FAIL,tylko 0 użytecznych filmów
+Robert Więckiewicz,FAIL,tylko 0 użytecznych filmów
+Dawid Ogrodnik,FAIL,tylko 0 użytecznych filmów
+Tomasz Karolak,FAIL,tylko 0 użytecznych filmów
+Piotr Fronczewski,FAIL,tylko 0 użytecznych filmów
+Wiktor Zborowski,FAIL,tylko 0 użytecznych filmów
+Artur Żmijewski,FAIL,tylko 0 użytecznych filmów
+Krystyna Janda,FAIL,tylko 0 użytecznych filmów
+Agata Kulesza,FAIL,tylko 0 użytecznych filmów
+Małgorzata Kożuchowska,FAIL,tylko 0 użytecznych filmów
+Danuta Stenka,FAIL,tylko 0 użytecznych filmów
+Katarzyna Figura,FAIL,tylko 0 użytecznych filmów
+Kinga Preis,FAIL,tylko 0 użytecznych filmów
+Dariusz Szpakowski,FAIL,tylko 0 użytecznych filmów
+Mateusz Borek,FAIL,tylko 0 użytecznych filmów
+Tomasz Smokowski,FAIL,tylko 0 użytecznych filmów
+Przemysław Rudzki,FAIL,tylko 0 użytecznych filmów
+Andrzej Twarowski,FAIL,tylko 0 użytecznych filmów
+Włodzimierz Szaranowicz,FAIL,tylko 0 użytecznych filmów
+Przemysław Babiarz,FAIL,tylko 0 użytecznych filmów
+Jacek Laskowski,FAIL,tylko 0 użytecznych filmów
+Tomasz Swędrowski,FAIL,tylko 0 użytecznych filmów
+Wojciech Drzyzga,FAIL,tylko 0 użytecznych filmów
+Zbigniew Boniek,FAIL,tylko 0 użytecznych filmów
+Wojciech Szczęsny,FAIL,tylko 0 użytecznych filmów
+Jakub Błaszczykowski,FAIL,tylko 0 użytecznych filmów
+Kamil Stoch,FAIL,tylko 0 użytecznych filmów
+Adam Małysz,FAIL,tylko 0 użytecznych filmów
+Iga Świątek,FAIL,tylko 0 użytecznych filmów
+Marcin Gortat,FAIL,tylko 0 użytecznych filmów
+Mariusz Pudzianowski,FAIL,tylko 0 użytecznych filmów
+Krzysztof Stanowski,FAIL,tylko 2 źródeł
+Tomasz Sekielski,FAIL,tylko 0 użytecznych filmów
+Piotr Kraśko,FAIL,tylko 0 użytecznych filmów
+Marcin Prokop,FAIL,tylko 0 użytecznych filmów
+Szymon Hołownia,FAIL,tylko 0 użytecznych filmów
+Monika Olejnik,FAIL,tylko 0 użytecznych filmów
+Bogdan Rymanowski,FAIL,tylko 2 źródeł
+Konrad Piasecki,FAIL,tylko 0 użytecznych filmów
+Robert Mazurek,FAIL,tylko 0 użytecznych filmów
+Tomasz Lis,FAIL,tylko 0 użytecznych filmów
+Hanna Lis,FAIL,tylko 0 użytecznych filmów
+Grażyna Torbicka,FAIL,tylko 0 użytecznych filmów
+Katarzyna Kolenda-Zaleska,FAIL,tylko 0 użytecznych filmów
+Anita Werner,FAIL,tylko 0 użytecznych filmów
+Diana Rudnik,FAIL,tylko 0 źródeł
+Karol Paciorek,FAIL,tylko 0 użytecznych filmów
+Łukasz Jakóbiak,FAIL,brak wspólnego głosu (0.38)
+Żurnalista,FAIL,tylko 1 źródeł
+Przemek Górczyk,FAIL,tylko 0 źródeł
+Adele,FAIL,film 0: za mało pasujących okien
+Brad Pitt,FAIL,brak wspólnego głosu (0.48)
+Emma Watson,FAIL,tylko 2 użytecznych filmów
+Meryl Streep,FAIL,brak wspólnego głosu (0.07)
+Morgan Freeman,FAIL,film 0: za mało pasujących okien
+Bogusław Linda,FAIL,tylko 2 użytecznych filmów
+Janusz Gajos,OK,data\Janusz_Gajos\Janusz_Gajos_1.wav,https://www.youtube.com/watch?v=B0w3ANn74zA,400.0
+Janusz Gajos,OK,data\Janusz_Gajos\Janusz_Gajos_2.wav,https://www.youtube.com/watch?v=B0w3ANn74zA,310.0
+Janusz Gajos,OK,data\Janusz_Gajos\Janusz_Gajos_3.wav,https://www.youtube.com/watch?v=Hj7vSGkcIyE,460.0
+Janusz Gajos,OK,data\Janusz_Gajos\Janusz_Gajos_4.wav,https://www.youtube.com/watch?v=Hj7vSGkcIyE,350.0
+Janusz Gajos,OK,data_test\Janusz_Gajos\Janusz_Gajos_test.wav,https://www.youtube.com/watch?v=_JRoWJKgP38,0.0
+Jerzy Stuhr,OK,data\Jerzy_Stuhr\Jerzy_Stuhr_1.wav,https://www.youtube.com/watch?v=kBZtRclcxVU,380.0
+Jerzy Stuhr,OK,data\Jerzy_Stuhr\Jerzy_Stuhr_2.wav,https://www.youtube.com/watch?v=kBZtRclcxVU,130.0
+Jerzy Stuhr,OK,data\Jerzy_Stuhr\Jerzy_Stuhr_3.wav,https://www.youtube.com/watch?v=7r5z29kxSR0,330.0
+Jerzy Stuhr,OK,data\Jerzy_Stuhr\Jerzy_Stuhr_4.wav,https://www.youtube.com/watch?v=7r5z29kxSR0,290.0
+Jerzy Stuhr,OK,data_test\Jerzy_Stuhr\Jerzy_Stuhr_test.wav,https://www.youtube.com/watch?v=rVCT96GLK6o,140.0
+Maciej Stuhr,OK,data\Maciej_Stuhr\Maciej_Stuhr_1.wav,https://www.youtube.com/watch?v=F4B2HX7u3RI,100.0
+Maciej Stuhr,OK,data\Maciej_Stuhr\Maciej_Stuhr_2.wav,https://www.youtube.com/watch?v=F4B2HX7u3RI,410.0
+Maciej Stuhr,OK,data\Maciej_Stuhr\Maciej_Stuhr_3.wav,https://www.youtube.com/watch?v=Ef1uZUY8deg,430.0
+Maciej Stuhr,OK,data\Maciej_Stuhr\Maciej_Stuhr_4.wav,https://www.youtube.com/watch?v=Ef1uZUY8deg,570.0
+Maciej Stuhr,OK,data_test\Maciej_Stuhr\Maciej_Stuhr_test.wav,https://www.youtube.com/watch?v=iScsF-bXsuo,570.0
+Tomasz Kot,FAIL,brak wspólnego głosu (0.10)
+Piotr Adamczyk,FAIL,tylko 1 źródeł
+Borys Szyc,FAIL,film 1: za mało pasujących okien
+Marcin Dorociński,OK,data\Marcin_Dorocinski\Marcin_Dorocinski_1.wav,https://www.youtube.com/watch?v=EPD-biKz-zo,370.0
+Marcin Dorociński,OK,data\Marcin_Dorocinski\Marcin_Dorocinski_2.wav,https://www.youtube.com/watch?v=EPD-biKz-zo,290.0
+Marcin Dorociński,OK,data\Marcin_Dorocinski\Marcin_Dorocinski_3.wav,https://www.youtube.com/watch?v=56dQVt6fxRw,380.0
+Marcin Dorociński,OK,data\Marcin_Dorocinski\Marcin_Dorocinski_4.wav,https://www.youtube.com/watch?v=56dQVt6fxRw,320.0
+Marcin Dorociński,OK,data_test\Marcin_Dorocinski\Marcin_Dorocinski_test.wav,https://www.youtube.com/watch?v=0rLTIdDYPQ0,230.0
+Andrzej Grabowski,FAIL,brak wspólnego głosu (0.11)
+Michał Żebrowski,FAIL,brak wspólnego głosu (0.22)
+Olaf Lubaszenko,FAIL,brak wspólnego głosu (0.37)
+Arkadiusz Jakubik,OK,data\Arkadiusz_Jakubik\Arkadiusz_Jakubik_1.wav,https://www.youtube.com/watch?v=eUNmL1QyYS8,90.0
+Arkadiusz Jakubik,OK,data\Arkadiusz_Jakubik\Arkadiusz_Jakubik_2.wav,https://www.youtube.com/watch?v=eUNmL1QyYS8,510.0
+Arkadiusz Jakubik,OK,data\Arkadiusz_Jakubik\Arkadiusz_Jakubik_3.wav,https://www.youtube.com/watch?v=8vYgdcHp-K8,360.0
+Arkadiusz Jakubik,OK,data\Arkadiusz_Jakubik\Arkadiusz_Jakubik_4.wav,https://www.youtube.com/watch?v=8vYgdcHp-K8,40.0
+Arkadiusz Jakubik,OK,data_test\Arkadiusz_Jakubik\Arkadiusz_Jakubik_test.wav,https://www.youtube.com/watch?v=mdtmR_GAtvg,440.0
+Robert Więckiewicz,OK,data\Robert_Wieckiewicz\Robert_Wieckiewicz_1.wav,https://www.youtube.com/watch?v=_YjXcj47vHo,560.0
+Robert Więckiewicz,OK,data\Robert_Wieckiewicz\Robert_Wieckiewicz_2.wav,https://www.youtube.com/watch?v=_YjXcj47vHo,580.0
+Robert Więckiewicz,OK,data\Robert_Wieckiewicz\Robert_Wieckiewicz_3.wav,https://www.youtube.com/watch?v=2g5qLZOa3d8,580.0
+Robert Więckiewicz,OK,data\Robert_Wieckiewicz\Robert_Wieckiewicz_4.wav,https://www.youtube.com/watch?v=2g5qLZOa3d8,390.0
+Robert Więckiewicz,OK,data_test\Robert_Wieckiewicz\Robert_Wieckiewicz_test.wav,https://www.youtube.com/watch?v=3jarLL1Jvs0,500.0
+Dawid Ogrodnik,OK,data\Dawid_Ogrodnik\Dawid_Ogrodnik_1.wav,https://www.youtube.com/watch?v=F6U7z9YYy-c,200.0
+Dawid Ogrodnik,OK,data\Dawid_Ogrodnik\Dawid_Ogrodnik_2.wav,https://www.youtube.com/watch?v=F6U7z9YYy-c,540.0
+Dawid Ogrodnik,OK,data\Dawid_Ogrodnik\Dawid_Ogrodnik_3.wav,https://www.youtube.com/watch?v=2W8yDRtxxZw,520.0
+Dawid Ogrodnik,OK,data\Dawid_Ogrodnik\Dawid_Ogrodnik_4.wav,https://www.youtube.com/watch?v=2W8yDRtxxZw,280.0
+Dawid Ogrodnik,OK,data_test\Dawid_Ogrodnik\Dawid_Ogrodnik_test.wav,https://www.youtube.com/watch?v=pkNRUK_xpPM,180.0
+Tomasz Karolak,FAIL,brak wspólnego głosu (0.13)
+Piotr Fronczewski,OK,data\Piotr_Fronczewski\Piotr_Fronczewski_1.wav,https://www.youtube.com/watch?v=Zithl93X6m0,230.0
+Piotr Fronczewski,OK,data\Piotr_Fronczewski\Piotr_Fronczewski_2.wav,https://www.youtube.com/watch?v=Zithl93X6m0,260.0
+Piotr Fronczewski,OK,data\Piotr_Fronczewski\Piotr_Fronczewski_3.wav,https://www.youtube.com/watch?v=qrcA-T56Suk,440.0
+Piotr Fronczewski,OK,data\Piotr_Fronczewski\Piotr_Fronczewski_4.wav,https://www.youtube.com/watch?v=qrcA-T56Suk,460.0
+Piotr Fronczewski,OK,data_test\Piotr_Fronczewski\Piotr_Fronczewski_test.wav,https://www.youtube.com/watch?v=B4fV_WFeIeg,420.0
+Wiktor Zborowski,OK,data\Wiktor_Zborowski\Wiktor_Zborowski_1.wav,https://www.youtube.com/watch?v=HC8rxbpFjoI,390.0
+Wiktor Zborowski,OK,data\Wiktor_Zborowski\Wiktor_Zborowski_2.wav,https://www.youtube.com/watch?v=HC8rxbpFjoI,80.0
+Wiktor Zborowski,OK,data\Wiktor_Zborowski\Wiktor_Zborowski_3.wav,https://www.youtube.com/watch?v=HCh9z4HD9Cg,380.0
+Wiktor Zborowski,OK,data\Wiktor_Zborowski\Wiktor_Zborowski_4.wav,https://www.youtube.com/watch?v=HCh9z4HD9Cg,340.0
+Wiktor Zborowski,OK,data_test\Wiktor_Zborowski\Wiktor_Zborowski_test.wav,https://www.youtube.com/watch?v=019GuJ1ssXs,370.0
+Artur Żmijewski,FAIL,brak wspólnego głosu (0.16)
+Krystyna Janda,FAIL,tylko 2 użytecznych filmów
+Agata Kulesza,OK,data\Agata_Kulesza\Agata_Kulesza_1.wav,https://www.youtube.com/watch?v=2U5hC4gsuIA,490.0
+Agata Kulesza,OK,data\Agata_Kulesza\Agata_Kulesza_2.wav,https://www.youtube.com/watch?v=2U5hC4gsuIA,510.0
+Agata Kulesza,OK,data\Agata_Kulesza\Agata_Kulesza_3.wav,https://www.youtube.com/watch?v=ApneYyG49yw,290.0
+Agata Kulesza,OK,data\Agata_Kulesza\Agata_Kulesza_4.wav,https://www.youtube.com/watch?v=ApneYyG49yw,550.0
+Agata Kulesza,OK,data_test\Agata_Kulesza\Agata_Kulesza_test.wav,https://www.youtube.com/watch?v=YaixzVmPPf0,340.0
+Małgorzata Kożuchowska,FAIL,brak wspólnego głosu (0.12)
+Danuta Stenka,FAIL,brak wspólnego głosu (0.10)
+Katarzyna Figura,FAIL,tylko 1 źródeł
+Kinga Preis,OK,data\Kinga_Preis\Kinga_Preis_1.wav,https://www.youtube.com/watch?v=owCw0QIuaBo,310.0
+Kinga Preis,OK,data\Kinga_Preis\Kinga_Preis_2.wav,https://www.youtube.com/watch?v=owCw0QIuaBo,380.0
+Kinga Preis,OK,data\Kinga_Preis\Kinga_Preis_3.wav,https://www.youtube.com/watch?v=jlyQWHQFteg,130.0
+Kinga Preis,OK,data\Kinga_Preis\Kinga_Preis_4.wav,https://www.youtube.com/watch?v=jlyQWHQFteg,210.0
+Kinga Preis,OK,data_test\Kinga_Preis\Kinga_Preis_test.wav,https://www.youtube.com/watch?v=l1sCCnlk9vU,380.0
+Dariusz Szpakowski,FAIL,film 1: za mało pasujących okien
+Mateusz Borek,OK,data\Mateusz_Borek\Mateusz_Borek_1.wav,https://www.youtube.com/watch?v=gPEj6lFPTqk,30.0
+Mateusz Borek,OK,data\Mateusz_Borek\Mateusz_Borek_2.wav,https://www.youtube.com/watch?v=gPEj6lFPTqk,230.0
+Mateusz Borek,OK,data\Mateusz_Borek\Mateusz_Borek_3.wav,https://www.youtube.com/watch?v=p6NcGUlVxfM,410.0
+Mateusz Borek,OK,data\Mateusz_Borek\Mateusz_Borek_4.wav,https://www.youtube.com/watch?v=p6NcGUlVxfM,350.0
+Mateusz Borek,OK,data_test\Mateusz_Borek\Mateusz_Borek_test.wav,https://www.youtube.com/watch?v=94X6Bhc9aSM,150.0
+Tomasz Smokowski,FAIL,brak wspólnego głosu (0.42)
+Przemysław Rudzki,FAIL,brak wspólnego głosu (0.48)
+Andrzej Twarowski,FAIL,film 1: za mało pasujących okien
+Włodzimierz Szaranowicz,FAIL,film 1: za mało pasujących okien
+Przemysław Babiarz,OK,data\Przemyslaw_Babiarz\Przemyslaw_Babiarz_1.wav,https://www.youtube.com/watch?v=Dep0xxdl4Gw,300.0
+Przemysław Babiarz,OK,data\Przemyslaw_Babiarz\Przemyslaw_Babiarz_2.wav,https://www.youtube.com/watch?v=Dep0xxdl4Gw,240.0
+Przemysław Babiarz,OK,data\Przemyslaw_Babiarz\Przemyslaw_Babiarz_3.wav,https://www.youtube.com/watch?v=jv_FRmyA9No,80.0
+Przemysław Babiarz,OK,data\Przemyslaw_Babiarz\Przemyslaw_Babiarz_4.wav,https://www.youtube.com/watch?v=jv_FRmyA9No,150.0
+Przemysław Babiarz,OK,data_test\Przemyslaw_Babiarz\Przemyslaw_Babiarz_test.wav,https://www.youtube.com/watch?v=wSGlGEhJccA,260.0
+Jacek Laskowski,OK,data\Jacek_Laskowski\Jacek_Laskowski_1.wav,https://www.youtube.com/watch?v=O0_j0-IIdpU,350.0
+Jacek Laskowski,OK,data\Jacek_Laskowski\Jacek_Laskowski_2.wav,https://www.youtube.com/watch?v=O0_j0-IIdpU,500.0
+Jacek Laskowski,OK,data\Jacek_Laskowski\Jacek_Laskowski_3.wav,https://www.youtube.com/watch?v=UvaZ4uQOJvE,540.0
+Jacek Laskowski,OK,data\Jacek_Laskowski\Jacek_Laskowski_4.wav,https://www.youtube.com/watch?v=UvaZ4uQOJvE,360.0
+Jacek Laskowski,OK,data_test\Jacek_Laskowski\Jacek_Laskowski_test.wav,https://www.youtube.com/watch?v=QaWJRhqqT2k,70.0
+Tomasz Swędrowski,FAIL,film 0: za mało pasujących okien
+Wojciech Drzyzga,OK,data\Wojciech_Drzyzga\Wojciech_Drzyzga_1.wav,https://www.youtube.com/watch?v=7KfEq4o-44U,20.0
+Wojciech Drzyzga,OK,data\Wojciech_Drzyzga\Wojciech_Drzyzga_2.wav,https://www.youtube.com/watch?v=7KfEq4o-44U,170.0
+Wojciech Drzyzga,OK,data\Wojciech_Drzyzga\Wojciech_Drzyzga_3.wav,https://www.youtube.com/watch?v=NNdUom1E2uo,360.0
+Wojciech Drzyzga,OK,data\Wojciech_Drzyzga\Wojciech_Drzyzga_4.wav,https://www.youtube.com/watch?v=NNdUom1E2uo,460.0
+Wojciech Drzyzga,OK,data_test\Wojciech_Drzyzga\Wojciech_Drzyzga_test.wav,https://www.youtube.com/watch?v=v3vRZ3vaoDY,80.0
+Zbigniew Boniek,FAIL,brak wspólnego głosu (0.10)
+Wojciech Szczęsny,FAIL,film 1: za mało pasujących okien
+Jakub Błaszczykowski,FAIL,brak wspólnego głosu (0.15)
+Kamil Stoch,FAIL,film 1: za mało pasujących okien
+Adam Małysz,FAIL,tylko 1 źródeł
+Iga Świątek,OK,data\Iga_Swiatek\Iga_Swiatek_1.wav,https://www.youtube.com/watch?v=m6IEkBRgxoM,180.0
+Iga Świątek,OK,data\Iga_Swiatek\Iga_Swiatek_2.wav,https://www.youtube.com/watch?v=m6IEkBRgxoM,200.0
+Iga Świątek,OK,data\Iga_Swiatek\Iga_Swiatek_3.wav,https://www.youtube.com/watch?v=6lg_waJaBdA,520.0
+Iga Świątek,OK,data\Iga_Swiatek\Iga_Swiatek_4.wav,https://www.youtube.com/watch?v=6lg_waJaBdA,410.0
+Iga Świątek,OK,data_test\Iga_Swiatek\Iga_Swiatek_test.wav,https://www.youtube.com/watch?v=dcTXrtbMMAI,210.0
+Marcin Gortat,FAIL,film 2: za mało pasujących okien
+Mariusz Pudzianowski,FAIL,brak wspólnego głosu (0.46)
+Krzysztof Stanowski,FAIL,brak wspólnego głosu (0.05)
+Tomasz Sekielski,OK,data\Tomasz_Sekielski\Tomasz_Sekielski_1.wav,https://www.youtube.com/watch?v=oNLh8aD_2A4,560.0
+Tomasz Sekielski,OK,data\Tomasz_Sekielski\Tomasz_Sekielski_2.wav,https://www.youtube.com/watch?v=oNLh8aD_2A4,400.0
+Tomasz Sekielski,OK,data\Tomasz_Sekielski\Tomasz_Sekielski_3.wav,https://www.youtube.com/watch?v=Bj6UfzQWoR0,310.0
+Tomasz Sekielski,OK,data\Tomasz_Sekielski\Tomasz_Sekielski_4.wav,https://www.youtube.com/watch?v=Bj6UfzQWoR0,410.0
+Tomasz Sekielski,OK,data_test\Tomasz_Sekielski\Tomasz_Sekielski_test.wav,https://www.youtube.com/watch?v=0t2Jd0rv9RU,470.0
+Piotr Kraśko,FAIL,tylko 1 użytecznych filmów
+Marcin Prokop,OK,data\Marcin_Prokop\Marcin_Prokop_1.wav,https://www.youtube.com/watch?v=PxCQh0W3Ah8,380.0
+Marcin Prokop,OK,data\Marcin_Prokop\Marcin_Prokop_2.wav,https://www.youtube.com/watch?v=PxCQh0W3Ah8,110.0
+Marcin Prokop,OK,data\Marcin_Prokop\Marcin_Prokop_3.wav,https://www.youtube.com/watch?v=xgcYk9ZHwSY,420.0
+Marcin Prokop,OK,data\Marcin_Prokop\Marcin_Prokop_4.wav,https://www.youtube.com/watch?v=xgcYk9ZHwSY,40.0
+Marcin Prokop,OK,data_test\Marcin_Prokop\Marcin_Prokop_test.wav,https://www.youtube.com/watch?v=kOqON-Bw9SQ,10.0
+Szymon Hołownia,OK,data\Szymon_Holownia\Szymon_Holownia_1.wav,https://www.youtube.com/watch?v=DQmDETz4LgQ,180.0
+Szymon Hołownia,OK,data\Szymon_Holownia\Szymon_Holownia_2.wav,https://www.youtube.com/watch?v=DQmDETz4LgQ,500.0
+Szymon Hołownia,OK,data\Szymon_Holownia\Szymon_Holownia_3.wav,https://www.youtube.com/watch?v=DhYKjx8qTWM,150.0
+Szymon Hołownia,OK,data\Szymon_Holownia\Szymon_Holownia_4.wav,https://www.youtube.com/watch?v=DhYKjx8qTWM,280.0
+Szymon Hołownia,OK,data_test\Szymon_Holownia\Szymon_Holownia_test.wav,https://www.youtube.com/watch?v=bfbvaU1Uz_c,320.0
+Monika Olejnik,FAIL,brak wspólnego głosu (0.46)
+Bogdan Rymanowski,OK,data\Bogdan_Rymanowski\Bogdan_Rymanowski_1.wav,https://www.youtube.com/watch?v=UVC-QtE1OWU,430.0
+Bogdan Rymanowski,OK,data\Bogdan_Rymanowski\Bogdan_Rymanowski_2.wav,https://www.youtube.com/watch?v=UVC-QtE1OWU,300.0
+Bogdan Rymanowski,OK,data\Bogdan_Rymanowski\Bogdan_Rymanowski_3.wav,https://www.youtube.com/watch?v=wIK4Slex1U0,390.0
+Bogdan Rymanowski,OK,data\Bogdan_Rymanowski\Bogdan_Rymanowski_4.wav,https://www.youtube.com/watch?v=wIK4Slex1U0,160.0
+Bogdan Rymanowski,OK,data_test\Bogdan_Rymanowski\Bogdan_Rymanowski_test.wav,https://www.youtube.com/watch?v=ye_ap2senS4,160.0
+Konrad Piasecki,OK,data\Konrad_Piasecki\Konrad_Piasecki_1.wav,https://www.youtube.com/watch?v=0Lc2QDgNVOs,260.0
+Konrad Piasecki,OK,data\Konrad_Piasecki\Konrad_Piasecki_2.wav,https://www.youtube.com/watch?v=0Lc2QDgNVOs,210.0
+Konrad Piasecki,OK,data\Konrad_Piasecki\Konrad_Piasecki_3.wav,https://www.youtube.com/watch?v=UBwKWKZ3sLU,480.0
+Konrad Piasecki,OK,data\Konrad_Piasecki\Konrad_Piasecki_4.wav,https://www.youtube.com/watch?v=UBwKWKZ3sLU,450.0
+Konrad Piasecki,OK,data_test\Konrad_Piasecki\Konrad_Piasecki_test.wav,https://www.youtube.com/watch?v=8rDym07Df5o,190.0
+Robert Mazurek,OK,data\Robert_Mazurek\Robert_Mazurek_1.wav,https://www.youtube.com/watch?v=j-TH2gxbUrk,210.0
+Robert Mazurek,OK,data\Robert_Mazurek\Robert_Mazurek_2.wav,https://www.youtube.com/watch?v=j-TH2gxbUrk,230.0
+Robert Mazurek,OK,data\Robert_Mazurek\Robert_Mazurek_3.wav,https://www.youtube.com/watch?v=S6i6NDpuZJs,500.0
+Robert Mazurek,OK,data\Robert_Mazurek\Robert_Mazurek_4.wav,https://www.youtube.com/watch?v=S6i6NDpuZJs,190.0
+Robert Mazurek,OK,data_test\Robert_Mazurek\Robert_Mazurek_test.wav,https://www.youtube.com/watch?v=ByMCsrfSXh0,120.0
+Tomasz Lis,FAIL,brak wspólnego głosu (0.46)
+Hanna Lis,OK,data\Hanna_Lis\Hanna_Lis_1.wav,https://www.youtube.com/watch?v=kJUnOP2nUwU,440.0
+Hanna Lis,OK,data\Hanna_Lis\Hanna_Lis_2.wav,https://www.youtube.com/watch?v=kJUnOP2nUwU,210.0
+Hanna Lis,OK,data\Hanna_Lis\Hanna_Lis_3.wav,https://www.youtube.com/watch?v=CNE1KvQdepg,580.0
+Hanna Lis,OK,data\Hanna_Lis\Hanna_Lis_4.wav,https://www.youtube.com/watch?v=CNE1KvQdepg,230.0
+Hanna Lis,OK,data_test\Hanna_Lis\Hanna_Lis_test.wav,https://www.youtube.com/watch?v=eTyQ1xwSZEE,400.0
+Grażyna Torbicka,FAIL,film 2: za mało pasujących okien
+Katarzyna Kolenda-Zaleska,FAIL,film 1: za mało pasujących okien
+Anita Werner,FAIL,brak wspólnego głosu (0.14)
+Diana Rudnik,FAIL,tylko 0 źródeł
+Karol Paciorek,OK,data\Karol_Paciorek\Karol_Paciorek_1.wav,https://www.youtube.com/watch?v=YaqtX6G1Y1w,510.0
+Karol Paciorek,OK,data\Karol_Paciorek\Karol_Paciorek_2.wav,https://www.youtube.com/watch?v=YaqtX6G1Y1w,320.0
+Karol Paciorek,OK,data\Karol_Paciorek\Karol_Paciorek_3.wav,https://www.youtube.com/watch?v=t9tJmkH_K74,60.0
+Karol Paciorek,OK,data\Karol_Paciorek\Karol_Paciorek_4.wav,https://www.youtube.com/watch?v=t9tJmkH_K74,300.0
+Karol Paciorek,OK,data_test\Karol_Paciorek\Karol_Paciorek_test.wav,https://www.youtube.com/watch?v=9trdFLIkDoc,270.0
+Łukasz Jakóbiak,FAIL,brak wspólnego głosu (0.29)
+Żurnalista,FAIL,tylko 1 źródeł
+Przemek Górczyk,FAIL,tylko 0 źródeł
+Igor Zalewski,OK,data\Igor_Zalewski\Igor_Zalewski_1.wav,https://www.youtube.com/watch?v=EkcphIjn9aA,310.0
+Igor Zalewski,OK,data\Igor_Zalewski\Igor_Zalewski_2.wav,https://www.youtube.com/watch?v=EkcphIjn9aA,540.0
+Igor Zalewski,OK,data\Igor_Zalewski\Igor_Zalewski_3.wav,https://www.youtube.com/watch?v=PCpozmvIgl0,550.0
+Igor Zalewski,OK,data\Igor_Zalewski\Igor_Zalewski_4.wav,https://www.youtube.com/watch?v=PCpozmvIgl0,340.0
+Igor Zalewski,OK,data_test\Igor_Zalewski\Igor_Zalewski_test.wav,https://www.youtube.com/watch?v=30QEe74PXGw,240.0
+Rafał Ziemkiewicz,OK,data\Rafal_Ziemkiewicz\Rafal_Ziemkiewicz_1.wav,https://www.youtube.com/watch?v=eVwVN4Bdzak,0.0
+Rafał Ziemkiewicz,OK,data\Rafal_Ziemkiewicz\Rafal_Ziemkiewicz_2.wav,https://www.youtube.com/watch?v=eVwVN4Bdzak,50.0
+Rafał Ziemkiewicz,OK,data\Rafal_Ziemkiewicz\Rafal_Ziemkiewicz_3.wav,https://www.youtube.com/watch?v=t8ID-ybxrow,470.0
+Rafał Ziemkiewicz,OK,data\Rafal_Ziemkiewicz\Rafal_Ziemkiewicz_4.wav,https://www.youtube.com/watch?v=t8ID-ybxrow,490.0
+Rafał Ziemkiewicz,OK,data_test\Rafal_Ziemkiewicz\Rafal_Ziemkiewicz_test.wav,https://www.youtube.com/watch?v=faxGEv_fBTU,400.0
+Wojciech Cejrowski,OK,data\Wojciech_Cejrowski\Wojciech_Cejrowski_1.wav,https://www.youtube.com/watch?v=4XO8_J6Ty4Y,200.0
+Wojciech Cejrowski,OK,data\Wojciech_Cejrowski\Wojciech_Cejrowski_2.wav,https://www.youtube.com/watch?v=4XO8_J6Ty4Y,170.0
+Wojciech Cejrowski,OK,data\Wojciech_Cejrowski\Wojciech_Cejrowski_3.wav,https://www.youtube.com/watch?v=gYOWxy4IRvU,260.0
+Wojciech Cejrowski,OK,data\Wojciech_Cejrowski\Wojciech_Cejrowski_4.wav,https://www.youtube.com/watch?v=gYOWxy4IRvU,60.0
+Wojciech Cejrowski,OK,data_test\Wojciech_Cejrowski\Wojciech_Cejrowski_test.wav,https://www.youtube.com/watch?v=SNg57m6uiO0,130.0
+Dawid Podsiadło,FAIL,film 1: za mało pasujących okien
+Taco Hemingway,FAIL,film 1: za mało pasujących okien
+Quebonafide,FAIL,film 1: za mało pasujących okien
+Mata,FAIL,brak wspólnego głosu (0.35)
+Sokół,FAIL,brak wspólnego głosu (0.38)
+O.S.T.R.,FAIL,tylko 2 źródeł
+Pezet,OK,data\Pezet\Pezet_1.wav,https://www.youtube.com/watch?v=bMUsL4Hl9cs,240.0
+Pezet,OK,data\Pezet\Pezet_2.wav,https://www.youtube.com/watch?v=bMUsL4Hl9cs,360.0
+Pezet,OK,data\Pezet\Pezet_3.wav,https://www.youtube.com/watch?v=fbcYnyWigU4,420.0
+Pezet,OK,data\Pezet\Pezet_4.wav,https://www.youtube.com/watch?v=fbcYnyWigU4,230.0
+Pezet,OK,data_test\Pezet\Pezet_test.wav,https://www.youtube.com/watch?v=1y50m33Znew,480.0
+Tede,FAIL,tylko 2 użytecznych filmów
+Kazik Staszewski,OK,data\Kazik_Staszewski\Kazik_Staszewski_1.wav,https://www.youtube.com/watch?v=5Dp3FznrKFw,580.0
+Kazik Staszewski,OK,data\Kazik_Staszewski\Kazik_Staszewski_2.wav,https://www.youtube.com/watch?v=5Dp3FznrKFw,180.0
+Kazik Staszewski,OK,data\Kazik_Staszewski\Kazik_Staszewski_3.wav,https://www.youtube.com/watch?v=OjTcOIopSDo,170.0
+Kazik Staszewski,OK,data\Kazik_Staszewski\Kazik_Staszewski_4.wav,https://www.youtube.com/watch?v=OjTcOIopSDo,440.0
+Kazik Staszewski,OK,data_test\Kazik_Staszewski\Kazik_Staszewski_test.wav,https://www.youtube.com/watch?v=99bhPutnfDc,120.0
+Muniek Staszczyk,OK,data\Muniek_Staszczyk\Muniek_Staszczyk_1.wav,https://www.youtube.com/watch?v=ApFYacnjie4,400.0
+Muniek Staszczyk,OK,data\Muniek_Staszczyk\Muniek_Staszczyk_2.wav,https://www.youtube.com/watch?v=ApFYacnjie4,510.0
+Muniek Staszczyk,OK,data\Muniek_Staszczyk\Muniek_Staszczyk_3.wav,https://www.youtube.com/watch?v=QmdDFxShsOE,460.0
+Muniek Staszczyk,OK,data\Muniek_Staszczyk\Muniek_Staszczyk_4.wav,https://www.youtube.com/watch?v=QmdDFxShsOE,560.0
+Muniek Staszczyk,OK,data_test\Muniek_Staszczyk\Muniek_Staszczyk_test.wav,https://www.youtube.com/watch?v=JRAeLt7kb_c,380.0
+Krzysztof Zalewski,FAIL,tylko 1 źródeł
+Kuba Badach,OK,data\Kuba_Badach\Kuba_Badach_1.wav,https://www.youtube.com/watch?v=JHD-k7s14Zs,350.0
+Kuba Badach,OK,data\Kuba_Badach\Kuba_Badach_2.wav,https://www.youtube.com/watch?v=JHD-k7s14Zs,10.0
+Kuba Badach,OK,data\Kuba_Badach\Kuba_Badach_3.wav,https://www.youtube.com/watch?v=82YFG1vt1eU,330.0
+Kuba Badach,OK,data\Kuba_Badach\Kuba_Badach_4.wav,https://www.youtube.com/watch?v=82YFG1vt1eU,500.0
+Kuba Badach,OK,data_test\Kuba_Badach\Kuba_Badach_test.wav,https://www.youtube.com/watch?v=SzBUdHvXyBo,100.0
+Andrzej Piaseczny,OK,data\Andrzej_Piaseczny\Andrzej_Piaseczny_1.wav,https://www.youtube.com/watch?v=Rtcztx6bf-8,290.0
+Andrzej Piaseczny,OK,data\Andrzej_Piaseczny\Andrzej_Piaseczny_2.wav,https://www.youtube.com/watch?v=Rtcztx6bf-8,260.0
+Andrzej Piaseczny,OK,data\Andrzej_Piaseczny\Andrzej_Piaseczny_3.wav,https://www.youtube.com/watch?v=5xEq22alX-o,500.0
+Andrzej Piaseczny,OK,data\Andrzej_Piaseczny\Andrzej_Piaseczny_4.wav,https://www.youtube.com/watch?v=5xEq22alX-o,360.0
+Andrzej Piaseczny,OK,data_test\Andrzej_Piaseczny\Andrzej_Piaseczny_test.wav,https://www.youtube.com/watch?v=dEXBAWBXvSc,190.0
+Michał Szpak,OK,data\Michal_Szpak\Michal_Szpak_1.wav,https://www.youtube.com/watch?v=f_zxrpcsdz8,380.0
+Michał Szpak,OK,data\Michal_Szpak\Michal_Szpak_2.wav,https://www.youtube.com/watch?v=f_zxrpcsdz8,300.0
+Michał Szpak,OK,data\Michal_Szpak\Michal_Szpak_3.wav,https://www.youtube.com/watch?v=AtQ_7eejp88,540.0
+Michał Szpak,OK,data\Michal_Szpak\Michal_Szpak_4.wav,https://www.youtube.com/watch?v=AtQ_7eejp88,210.0
+Michał Szpak,OK,data_test\Michal_Szpak\Michal_Szpak_test.wav,https://www.youtube.com/watch?v=APiyaoFcq6U,510.0
+Sanah,OK,data\Sanah\Sanah_1.wav,https://www.youtube.com/watch?v=-NECLbiN_UU,560.0
+Sanah,OK,data\Sanah\Sanah_2.wav,https://www.youtube.com/watch?v=-NECLbiN_UU,450.0
+Sanah,OK,data\Sanah\Sanah_3.wav,https://www.youtube.com/watch?v=iO05WuYGMVE,190.0
+Sanah,OK,data\Sanah\Sanah_4.wav,https://www.youtube.com/watch?v=iO05WuYGMVE,420.0
+Sanah,OK,data_test\Sanah\Sanah_test.wav,https://www.youtube.com/watch?v=q9WuK_QTJWg,170.0
+Doda,OK,data\Doda\Doda_1.wav,https://www.youtube.com/watch?v=EYT20psVYy8,560.0
+Doda,OK,data\Doda\Doda_2.wav,https://www.youtube.com/watch?v=EYT20psVYy8,530.0
+Doda,OK,data\Doda\Doda_3.wav,https://www.youtube.com/watch?v=5IYJWVVq2mI,480.0
+Doda,OK,data\Doda\Doda_4.wav,https://www.youtube.com/watch?v=5IYJWVVq2mI,460.0
+Doda,OK,data_test\Doda\Doda_test.wav,https://www.youtube.com/watch?v=9HFYWwpY6iI,340.0
+Edyta Górniak,OK,data\Edyta_Gorniak\Edyta_Gorniak_1.wav,https://www.youtube.com/watch?v=CuYWL6ONlqg,580.0
+Edyta Górniak,OK,data\Edyta_Gorniak\Edyta_Gorniak_2.wav,https://www.youtube.com/watch?v=CuYWL6ONlqg,540.0
+Edyta Górniak,OK,data\Edyta_Gorniak\Edyta_Gorniak_3.wav,https://www.youtube.com/watch?v=vX_OQtzB3vA,0.0
+Edyta Górniak,OK,data\Edyta_Gorniak\Edyta_Gorniak_4.wav,https://www.youtube.com/watch?v=vX_OQtzB3vA,100.0
+Edyta Górniak,OK,data_test\Edyta_Gorniak\Edyta_Gorniak_test.wav,https://www.youtube.com/watch?v=WlGOggocsSk,330.0
+Beata Kozidrak,OK,data\Beata_Kozidrak\Beata_Kozidrak_1.wav,https://www.youtube.com/watch?v=n59kXGl9OLg,240.0
+Beata Kozidrak,OK,data\Beata_Kozidrak\Beata_Kozidrak_2.wav,https://www.youtube.com/watch?v=n59kXGl9OLg,310.0
+Beata Kozidrak,OK,data\Beata_Kozidrak\Beata_Kozidrak_3.wav,https://www.youtube.com/watch?v=hpwAEdaeMQ0,520.0
+Beata Kozidrak,OK,data\Beata_Kozidrak\Beata_Kozidrak_4.wav,https://www.youtube.com/watch?v=hpwAEdaeMQ0,220.0
+Beata Kozidrak,OK,data_test\Beata_Kozidrak\Beata_Kozidrak_test.wav,https://www.youtube.com/watch?v=_CpbZBCtHLQ,280.0
+Kayah,FAIL,brak wspólnego głosu (0.16)
+Katarzyna Nosowska,OK,data\Katarzyna_Nosowska\Katarzyna_Nosowska_1.wav,https://www.youtube.com/watch?v=B2YrUNVNgJI,570.0
+Katarzyna Nosowska,OK,data\Katarzyna_Nosowska\Katarzyna_Nosowska_2.wav,https://www.youtube.com/watch?v=B2YrUNVNgJI,450.0
+Katarzyna Nosowska,OK,data\Katarzyna_Nosowska\Katarzyna_Nosowska_3.wav,https://www.youtube.com/watch?v=TEPT5MejtyA,160.0
+Katarzyna Nosowska,OK,data\Katarzyna_Nosowska\Katarzyna_Nosowska_4.wav,https://www.youtube.com/watch?v=TEPT5MejtyA,10.0
+Katarzyna Nosowska,OK,data_test\Katarzyna_Nosowska\Katarzyna_Nosowska_test.wav,https://www.youtube.com/watch?v=dDX-2M0UTgs,460.0
+Adele,OK,data\Adele\Adele_1.wav,https://www.youtube.com/watch?v=vwPDsSPaDsY,440.0
+Adele,OK,data\Adele\Adele_2.wav,https://www.youtube.com/watch?v=vwPDsSPaDsY,70.0
+Adele,OK,data\Adele\Adele_3.wav,https://www.youtube.com/watch?v=1gtPULpjzuA,220.0
+Adele,OK,data\Adele\Adele_4.wav,https://www.youtube.com/watch?v=1gtPULpjzuA,260.0
+Adele,OK,data_test\Adele\Adele_test.wav,https://www.youtube.com/watch?v=544DTGHIBM0,140.0
+Brad Pitt,OK,data\Brad_Pitt\Brad_Pitt_1.wav,https://www.youtube.com/watch?v=CQtaiNrYo7Y,40.0
+Brad Pitt,OK,data\Brad_Pitt\Brad_Pitt_2.wav,https://www.youtube.com/watch?v=CQtaiNrYo7Y,180.0
+Brad Pitt,OK,data\Brad_Pitt\Brad_Pitt_3.wav,https://www.youtube.com/watch?v=EOLafh8DPFM,100.0
+Brad Pitt,OK,data\Brad_Pitt\Brad_Pitt_4.wav,https://www.youtube.com/watch?v=EOLafh8DPFM,120.0
+Brad Pitt,OK,data_test\Brad_Pitt\Brad_Pitt_test.wav,https://www.youtube.com/watch?v=9BUYS1VnAR0,160.0
+Emma Watson,FAIL,brak wspólnego głosu (0.16)
+Meryl Streep,FAIL,tylko 1 źródeł
+Morgan Freeman,FAIL,"film 0: za mało pasujących okien (najlepsze 0.68, kandydatów 4)",https://www.youtube.com/watch?v=VFKlbYeXBQ8 | https://www.youtube.com/watch?v=YQBYB39A_S4 | https://www.youtube.com/watch?v=hmyrr3zW1hg
+Bogusław Linda,FAIL,tylko 2 źródeł
+Tomasz Kot,OK,data\Tomasz_Kot\Tomasz_Kot_1.wav,https://www.youtube.com/watch?v=xwt3-gquI5A,570.0
+Tomasz Kot,OK,data\Tomasz_Kot\Tomasz_Kot_2.wav,https://www.youtube.com/watch?v=xwt3-gquI5A,490.0
+Tomasz Kot,OK,data\Tomasz_Kot\Tomasz_Kot_3.wav,https://www.youtube.com/watch?v=FZYIuV9--74,260.0
+Tomasz Kot,OK,data\Tomasz_Kot\Tomasz_Kot_4.wav,https://www.youtube.com/watch?v=FZYIuV9--74,210.0
+Tomasz Kot,OK,data_test\Tomasz_Kot\Tomasz_Kot_test.wav,https://www.youtube.com/watch?v=uW7vj0kCwlA,260.0
+Piotr Adamczyk,OK,data\Piotr_Adamczyk\Piotr_Adamczyk_1.wav,https://www.youtube.com/watch?v=YpG2AGjrzCw,350.0
+Piotr Adamczyk,OK,data\Piotr_Adamczyk\Piotr_Adamczyk_2.wav,https://www.youtube.com/watch?v=YpG2AGjrzCw,460.0
+Piotr Adamczyk,OK,data\Piotr_Adamczyk\Piotr_Adamczyk_3.wav,https://www.youtube.com/watch?v=3ursAF82Ltg,440.0
+Piotr Adamczyk,OK,data\Piotr_Adamczyk\Piotr_Adamczyk_4.wav,https://www.youtube.com/watch?v=3ursAF82Ltg,180.0
+Piotr Adamczyk,OK,data_test\Piotr_Adamczyk\Piotr_Adamczyk_test.wav,https://www.youtube.com/watch?v=CcmtlfOr-9k,260.0
+Borys Szyc,OK,data\Borys_Szyc\Borys_Szyc_1.wav,https://www.youtube.com/watch?v=hfBIi2dnPG8,10.0
+Borys Szyc,OK,data\Borys_Szyc\Borys_Szyc_2.wav,https://www.youtube.com/watch?v=hfBIi2dnPG8,380.0
+Borys Szyc,OK,data\Borys_Szyc\Borys_Szyc_3.wav,https://www.youtube.com/watch?v=7YWJplAr5ME,180.0
+Borys Szyc,OK,data\Borys_Szyc\Borys_Szyc_4.wav,https://www.youtube.com/watch?v=7YWJplAr5ME,220.0
+Borys Szyc,OK,data_test\Borys_Szyc\Borys_Szyc_test.wav,https://www.youtube.com/watch?v=lLkdtjaKBnw,310.0
+Andrzej Grabowski,OK,data\Andrzej_Grabowski\Andrzej_Grabowski_1.wav,https://www.youtube.com/watch?v=YmOrSlt4Ijk,330.0
+Andrzej Grabowski,OK,data\Andrzej_Grabowski\Andrzej_Grabowski_2.wav,https://www.youtube.com/watch?v=YmOrSlt4Ijk,490.0
+Andrzej Grabowski,OK,data\Andrzej_Grabowski\Andrzej_Grabowski_3.wav,https://www.youtube.com/watch?v=LmfCgpEUMJ4,280.0
+Andrzej Grabowski,OK,data\Andrzej_Grabowski\Andrzej_Grabowski_4.wav,https://www.youtube.com/watch?v=LmfCgpEUMJ4,200.0
+Andrzej Grabowski,OK,data_test\Andrzej_Grabowski\Andrzej_Grabowski_test.wav,https://www.youtube.com/watch?v=oQHoib13H-M,180.0
+Michał Żebrowski,FAIL,brak wspólnego głosu (0.22)
+Olaf Lubaszenko,FAIL,tylko 2 użytecznych filmów
+Tomasz Karolak,FAIL,brak wspólnego głosu (0.13)
+Artur Żmijewski,FAIL,brak wspólnego głosu (0.07)
+Krystyna Janda,FAIL,brak wspólnego głosu (0.38)
+Małgorzata Kożuchowska,FAIL,brak wspólnego głosu (0.12)
+Danuta Stenka,FAIL,brak wspólnego głosu (0.17)
+Katarzyna Figura,FAIL,tylko 2 użytecznych filmów
+Dariusz Szpakowski,OK,data\Dariusz_Szpakowski\Dariusz_Szpakowski_1.wav,https://www.youtube.com/watch?v=_hnG1UOzZs0,530.0
+Dariusz Szpakowski,OK,data\Dariusz_Szpakowski\Dariusz_Szpakowski_2.wav,https://www.youtube.com/watch?v=_hnG1UOzZs0,500.0
+Dariusz Szpakowski,OK,data\Dariusz_Szpakowski\Dariusz_Szpakowski_3.wav,https://www.youtube.com/watch?v=-966YfNYP1M,230.0
+Dariusz Szpakowski,OK,data\Dariusz_Szpakowski\Dariusz_Szpakowski_4.wav,https://www.youtube.com/watch?v=-966YfNYP1M,110.0
+Dariusz Szpakowski,OK,data_test\Dariusz_Szpakowski\Dariusz_Szpakowski_test.wav,https://www.youtube.com/watch?v=TZRMWF-jm4k,240.0
+Tomasz Smokowski,OK,data\Tomasz_Smokowski\Tomasz_Smokowski_1.wav,https://www.youtube.com/watch?v=XSP0BXsEeAg,190.0
+Tomasz Smokowski,OK,data\Tomasz_Smokowski\Tomasz_Smokowski_2.wav,https://www.youtube.com/watch?v=XSP0BXsEeAg,210.0
+Tomasz Smokowski,OK,data\Tomasz_Smokowski\Tomasz_Smokowski_3.wav,https://www.youtube.com/watch?v=-eW_0fDI7sA,430.0
+Tomasz Smokowski,OK,data\Tomasz_Smokowski\Tomasz_Smokowski_4.wav,https://www.youtube.com/watch?v=-eW_0fDI7sA,400.0
+Tomasz Smokowski,OK,data_test\Tomasz_Smokowski\Tomasz_Smokowski_test.wav,https://www.youtube.com/watch?v=OdcotiK2BAE,490.0
+Przemysław Rudzki,OK,data\Przemyslaw_Rudzki\Przemyslaw_Rudzki_1.wav,https://www.youtube.com/watch?v=PWOa9jPE3bs,410.0
+Przemysław Rudzki,OK,data\Przemyslaw_Rudzki\Przemyslaw_Rudzki_2.wav,https://www.youtube.com/watch?v=PWOa9jPE3bs,510.0
+Przemysław Rudzki,OK,data\Przemyslaw_Rudzki\Przemyslaw_Rudzki_3.wav,https://www.youtube.com/watch?v=H8Nb2s-igoo,80.0
+Przemysław Rudzki,OK,data\Przemyslaw_Rudzki\Przemyslaw_Rudzki_4.wav,https://www.youtube.com/watch?v=H8Nb2s-igoo,220.0
+Przemysław Rudzki,OK,data_test\Przemyslaw_Rudzki\Przemyslaw_Rudzki_test.wav,https://www.youtube.com/watch?v=pp43BPWLGno,100.0
+Andrzej Twarowski,OK,data\Andrzej_Twarowski\Andrzej_Twarowski_1.wav,https://www.youtube.com/watch?v=X_jwFw7NwLw,560.0
+Andrzej Twarowski,OK,data\Andrzej_Twarowski\Andrzej_Twarowski_2.wav,https://www.youtube.com/watch?v=X_jwFw7NwLw,240.0
+Andrzej Twarowski,OK,data\Andrzej_Twarowski\Andrzej_Twarowski_3.wav,https://www.youtube.com/watch?v=NZfQWiWYNUY,510.0
+Andrzej Twarowski,OK,data\Andrzej_Twarowski\Andrzej_Twarowski_4.wav,https://www.youtube.com/watch?v=NZfQWiWYNUY,470.0
+Andrzej Twarowski,OK,data_test\Andrzej_Twarowski\Andrzej_Twarowski_test.wav,https://www.youtube.com/watch?v=kc1TIQgMefs,420.0
+Włodzimierz Szaranowicz,OK,data\Wlodzimierz_Szaranowicz\Wlodzimierz_Szaranowicz_1.wav,https://www.youtube.com/watch?v=S_R_7T8qQAY,80.0
+Włodzimierz Szaranowicz,OK,data\Wlodzimierz_Szaranowicz\Wlodzimierz_Szaranowicz_2.wav,https://www.youtube.com/watch?v=S_R_7T8qQAY,50.0
+Włodzimierz Szaranowicz,OK,data\Wlodzimierz_Szaranowicz\Wlodzimierz_Szaranowicz_3.wav,https://www.youtube.com/watch?v=OsL61qVBF1E,190.0
+Włodzimierz Szaranowicz,OK,data\Wlodzimierz_Szaranowicz\Wlodzimierz_Szaranowicz_4.wav,https://www.youtube.com/watch?v=OsL61qVBF1E,210.0
+Włodzimierz Szaranowicz,OK,data_test\Wlodzimierz_Szaranowicz\Wlodzimierz_Szaranowicz_test.wav,https://www.youtube.com/watch?v=7nrZivQ-JDc,30.0
+Tomasz Swędrowski,OK,data\Tomasz_Swedrowski\Tomasz_Swedrowski_1.wav,https://www.youtube.com/watch?v=bnN8MKn7Xu0,490.0
+Tomasz Swędrowski,OK,data\Tomasz_Swedrowski\Tomasz_Swedrowski_2.wav,https://www.youtube.com/watch?v=bnN8MKn7Xu0,580.0
+Tomasz Swędrowski,OK,data\Tomasz_Swedrowski\Tomasz_Swedrowski_3.wav,https://www.youtube.com/watch?v=lVkbjcKLwkg,470.0
+Tomasz Swędrowski,OK,data\Tomasz_Swedrowski\Tomasz_Swedrowski_4.wav,https://www.youtube.com/watch?v=lVkbjcKLwkg,170.0
+Tomasz Swędrowski,OK,data_test\Tomasz_Swedrowski\Tomasz_Swedrowski_test.wav,https://www.youtube.com/watch?v=bDTkJK06Fx8,50.0
+Zbigniew Boniek,FAIL,brak wspólnego głosu (0.12)
+Wojciech Szczęsny,OK,data\Wojciech_Szczesny\Wojciech_Szczesny_1.wav,https://www.youtube.com/watch?v=d7yJtfUJCUI,410.0
+Wojciech Szczęsny,OK,data\Wojciech_Szczesny\Wojciech_Szczesny_2.wav,https://www.youtube.com/watch?v=d7yJtfUJCUI,200.0
+Wojciech Szczęsny,OK,data\Wojciech_Szczesny\Wojciech_Szczesny_3.wav,https://www.youtube.com/watch?v=TuIuzOWLymU,250.0
+Wojciech Szczęsny,OK,data\Wojciech_Szczesny\Wojciech_Szczesny_4.wav,https://www.youtube.com/watch?v=TuIuzOWLymU,520.0
+Wojciech Szczęsny,OK,data_test\Wojciech_Szczesny\Wojciech_Szczesny_test.wav,https://www.youtube.com/watch?v=ycNbvVRkpzI,320.0
+Jakub Błaszczykowski,FAIL,brak wspólnego głosu (0.15)
+Kamil Stoch,FAIL,tylko 1 źródeł
+Adam Małysz,OK,data\Adam_Malysz\Adam_Malysz_1.wav,https://www.youtube.com/watch?v=11nyU1O0rHU,180.0
+Adam Małysz,OK,data\Adam_Malysz\Adam_Malysz_2.wav,https://www.youtube.com/watch?v=11nyU1O0rHU,120.0
+Adam Małysz,OK,data\Adam_Malysz\Adam_Malysz_3.wav,https://www.youtube.com/watch?v=elpcj4choIs,320.0
+Adam Małysz,OK,data\Adam_Malysz\Adam_Malysz_4.wav,https://www.youtube.com/watch?v=elpcj4choIs,130.0
+Adam Małysz,OK,data_test\Adam_Malysz\Adam_Malysz_test.wav,https://www.youtube.com/watch?v=gxcRrjv00vw,240.0
+Marcin Gortat,OK,data\Marcin_Gortat\Marcin_Gortat_1.wav,https://www.youtube.com/watch?v=xfmRpjL-UCg,530.0
+Marcin Gortat,OK,data\Marcin_Gortat\Marcin_Gortat_2.wav,https://www.youtube.com/watch?v=xfmRpjL-UCg,310.0
+Marcin Gortat,OK,data\Marcin_Gortat\Marcin_Gortat_3.wav,https://www.youtube.com/watch?v=UcLLZ3bxUbA,300.0
+Marcin Gortat,OK,data\Marcin_Gortat\Marcin_Gortat_4.wav,https://www.youtube.com/watch?v=UcLLZ3bxUbA,200.0
+Marcin Gortat,OK,data_test\Marcin_Gortat\Marcin_Gortat_test.wav,https://www.youtube.com/watch?v=D8Kv6NwZjZ0,180.0
+Mariusz Pudzianowski,FAIL,tylko 2 użytecznych filmów
+Krzysztof Stanowski,FAIL,brak wspólnego głosu (0.14)
+Piotr Kraśko,OK,data\Piotr_Krasko\Piotr_Krasko_1.wav,https://www.youtube.com/watch?v=F8vrxwzDerQ,310.0
+Piotr Kraśko,OK,data\Piotr_Krasko\Piotr_Krasko_2.wav,https://www.youtube.com/watch?v=F8vrxwzDerQ,100.0
+Piotr Kraśko,OK,data\Piotr_Krasko\Piotr_Krasko_3.wav,https://www.youtube.com/watch?v=91-ko4jU1vs,90.0
+Piotr Kraśko,OK,data\Piotr_Krasko\Piotr_Krasko_4.wav,https://www.youtube.com/watch?v=91-ko4jU1vs,430.0
+Piotr Kraśko,OK,data_test\Piotr_Krasko\Piotr_Krasko_test.wav,https://www.youtube.com/watch?v=g5XoYuqMfx8,150.0
+Monika Olejnik,FAIL,tylko 2 użytecznych filmów
+Tomasz Lis,OK,data\Tomasz_Lis\Tomasz_Lis_1.wav,https://www.youtube.com/watch?v=rLBpscymFiE,480.0
+Tomasz Lis,OK,data\Tomasz_Lis\Tomasz_Lis_2.wav,https://www.youtube.com/watch?v=rLBpscymFiE,190.0
+Tomasz Lis,OK,data\Tomasz_Lis\Tomasz_Lis_3.wav,https://www.youtube.com/watch?v=lVWokv7LvdI,390.0
+Tomasz Lis,OK,data\Tomasz_Lis\Tomasz_Lis_4.wav,https://www.youtube.com/watch?v=lVWokv7LvdI,450.0
+Tomasz Lis,OK,data_test\Tomasz_Lis\Tomasz_Lis_test.wav,https://www.youtube.com/watch?v=aFWkWeFC1QM,90.0
+Grażyna Torbicka,OK,data\Grazyna_Torbicka\Grazyna_Torbicka_1.wav,https://www.youtube.com/watch?v=uTBJ08kkEzE,430.0
+Grażyna Torbicka,OK,data\Grazyna_Torbicka\Grazyna_Torbicka_2.wav,https://www.youtube.com/watch?v=uTBJ08kkEzE,220.0
+Grażyna Torbicka,OK,data\Grazyna_Torbicka\Grazyna_Torbicka_3.wav,https://www.youtube.com/watch?v=CSC44ZmIyqQ,460.0
+Grażyna Torbicka,OK,data\Grazyna_Torbicka\Grazyna_Torbicka_4.wav,https://www.youtube.com/watch?v=CSC44ZmIyqQ,180.0
+Grażyna Torbicka,OK,data_test\Grazyna_Torbicka\Grazyna_Torbicka_test.wav,https://www.youtube.com/watch?v=xxQaJzZ5hk4,300.0
+Katarzyna Kolenda-Zaleska,OK,data\Katarzyna_Kolenda_Zaleska\Katarzyna_Kolenda_Zaleska_1.wav,https://www.youtube.com/watch?v=XFIbTcqtH-s,10.0
+Katarzyna Kolenda-Zaleska,OK,data\Katarzyna_Kolenda_Zaleska\Katarzyna_Kolenda_Zaleska_2.wav,https://www.youtube.com/watch?v=XFIbTcqtH-s,30.0
+Katarzyna Kolenda-Zaleska,OK,data\Katarzyna_Kolenda_Zaleska\Katarzyna_Kolenda_Zaleska_3.wav,https://www.youtube.com/watch?v=LcuW55aBH5w,130.0
+Katarzyna Kolenda-Zaleska,OK,data\Katarzyna_Kolenda_Zaleska\Katarzyna_Kolenda_Zaleska_4.wav,https://www.youtube.com/watch?v=LcuW55aBH5w,490.0
+Katarzyna Kolenda-Zaleska,OK,data_test\Katarzyna_Kolenda_Zaleska\Katarzyna_Kolenda_Zaleska_test.wav,https://www.youtube.com/watch?v=_GpGQdtDqVM,200.0
+Anita Werner,FAIL,brak wspólnego głosu (0.14)
+Diana Rudnik,FAIL,tylko 0 źródeł
+Łukasz Jakóbiak,FAIL,brak wspólnego głosu (0.28)
+Żurnalista,FAIL,tylko 2 źródeł
+Przemek Górczyk,FAIL,tylko 0 źródeł
+Dawid Podsiadło,OK,data\Dawid_Podsiadlo\Dawid_Podsiadlo_1.wav,https://www.youtube.com/watch?v=JBSIxMUYDE0,440.0
+Dawid Podsiadło,OK,data\Dawid_Podsiadlo\Dawid_Podsiadlo_2.wav,https://www.youtube.com/watch?v=JBSIxMUYDE0,260.0
+Dawid Podsiadło,OK,data\Dawid_Podsiadlo\Dawid_Podsiadlo_3.wav,https://www.youtube.com/watch?v=by35cAlr6Tk,540.0
+Dawid Podsiadło,OK,data\Dawid_Podsiadlo\Dawid_Podsiadlo_4.wav,https://www.youtube.com/watch?v=by35cAlr6Tk,520.0
+Dawid Podsiadło,OK,data_test\Dawid_Podsiadlo\Dawid_Podsiadlo_test.wav,https://www.youtube.com/watch?v=011QsJAy04Q,470.0
+Taco Hemingway,OK,data\Taco_Hemingway\Taco_Hemingway_1.wav,https://www.youtube.com/watch?v=BWm358BuCQA,50.0
+Taco Hemingway,OK,data\Taco_Hemingway\Taco_Hemingway_2.wav,https://www.youtube.com/watch?v=BWm358BuCQA,20.0
+Taco Hemingway,OK,data\Taco_Hemingway\Taco_Hemingway_3.wav,https://www.youtube.com/watch?v=Hs7bMBB3N3Q,120.0
+Taco Hemingway,OK,data\Taco_Hemingway\Taco_Hemingway_4.wav,https://www.youtube.com/watch?v=Hs7bMBB3N3Q,580.0
+Taco Hemingway,OK,data_test\Taco_Hemingway\Taco_Hemingway_test.wav,https://www.youtube.com/watch?v=slbNyTTdsfg,510.0
+Quebonafide,FAIL,tylko 1 źródeł
+Mata,FAIL,brak wspólnego głosu (0.35)
+Sokół,OK,data\Sokol\Sokol_1.wav,https://www.youtube.com/watch?v=KzJnn_y-cVE,10.0
+Sokół,OK,data\Sokol\Sokol_2.wav,https://www.youtube.com/watch?v=KzJnn_y-cVE,560.0
+Sokół,OK,data\Sokol\Sokol_3.wav,https://www.youtube.com/watch?v=SQAImsLLarw,90.0
+Sokół,OK,data\Sokol\Sokol_4.wav,https://www.youtube.com/watch?v=SQAImsLLarw,450.0
+Sokół,OK,data_test\Sokol\Sokol_test.wav,https://www.youtube.com/watch?v=esnl_qzyVUs,460.0
+O.S.T.R.,FAIL,tylko 2 źródeł
+Tede,OK,data\Tede\Tede_1.wav,https://www.youtube.com/watch?v=csoyTNwgXrQ,30.0
+Tede,OK,data\Tede\Tede_2.wav,https://www.youtube.com/watch?v=csoyTNwgXrQ,200.0
+Tede,OK,data\Tede\Tede_3.wav,https://www.youtube.com/watch?v=QTUQrzku9B0,510.0
+Tede,OK,data\Tede\Tede_4.wav,https://www.youtube.com/watch?v=QTUQrzku9B0,450.0
+Tede,OK,data_test\Tede\Tede_test.wav,https://www.youtube.com/watch?v=hLC0-Sk81T0,420.0
+Krzysztof Zalewski,FAIL,brak wspólnego głosu (0.09)
+Kayah,OK,data\Kayah\Kayah_1.wav,https://www.youtube.com/watch?v=i5oWEZZhfFc,390.0
+Kayah,OK,data\Kayah\Kayah_2.wav,https://www.youtube.com/watch?v=i5oWEZZhfFc,510.0
+Kayah,OK,data\Kayah\Kayah_3.wav,https://www.youtube.com/watch?v=LHaiQMzMdo8,230.0
+Kayah,OK,data\Kayah\Kayah_4.wav,https://www.youtube.com/watch?v=LHaiQMzMdo8,190.0
+Kayah,OK,data_test\Kayah\Kayah_test.wav,https://www.youtube.com/watch?v=YUDfxCQ2Y3o,90.0
+Emma Watson,OK,data\Emma_Watson\Emma_Watson_1.wav,https://www.youtube.com/watch?v=mwOB_pVNI1c,470.0
+Emma Watson,OK,data\Emma_Watson\Emma_Watson_2.wav,https://www.youtube.com/watch?v=mwOB_pVNI1c,210.0
+Emma Watson,OK,data\Emma_Watson\Emma_Watson_3.wav,https://www.youtube.com/watch?v=cQynYGDpyiw,170.0
+Emma Watson,OK,data\Emma_Watson\Emma_Watson_4.wav,https://www.youtube.com/watch?v=cQynYGDpyiw,210.0
+Emma Watson,OK,data_test\Emma_Watson\Emma_Watson_test.wav,https://www.youtube.com/watch?v=Aq5caDB3sNE,260.0
+Meryl Streep,FAIL,brak wspólnego głosu (0.10)
+Morgan Freeman,FAIL,"film 1: za mało pasujących okien (najlepsze 0.60, kandydatów 4)",https://www.youtube.com/watch?v=YQBYB39A_S4 | https://www.youtube.com/watch?v=VFKlbYeXBQ8 | https://www.youtube.com/watch?v=hmyrr3zW1hg
+Bogusław Linda,OK,data\Boguslaw_Linda\Boguslaw_Linda_1.wav,https://www.youtube.com/watch?v=L8t_ANWlPTg,170.0
+Bogusław Linda,OK,data\Boguslaw_Linda\Boguslaw_Linda_2.wav,https://www.youtube.com/watch?v=L8t_ANWlPTg,280.0
+Bogusław Linda,OK,data\Boguslaw_Linda\Boguslaw_Linda_3.wav,https://www.youtube.com/watch?v=9Ho9WS0SPzw,20.0
+Bogusław Linda,OK,data\Boguslaw_Linda\Boguslaw_Linda_4.wav,https://www.youtube.com/watch?v=9Ho9WS0SPzw,190.0
+Bogusław Linda,OK,data_test\Boguslaw_Linda\Boguslaw_Linda_test.wav,https://www.youtube.com/watch?v=eRCD61zJFVs,520.0
+Michał Żebrowski,FAIL,brak wspólnego głosu (0.22)
+Olaf Lubaszenko,FAIL,brak wspólnego głosu (0.37)
+Tomasz Karolak,FAIL,tylko 1 źródeł
+Artur Żmijewski,FAIL,brak wspólnego głosu (0.06)
+Krystyna Janda,OK,data\Krystyna_Janda\Krystyna_Janda_1.wav,https://www.youtube.com/watch?v=e35rYw6pF7A,510.0
+Krystyna Janda,OK,data\Krystyna_Janda\Krystyna_Janda_2.wav,https://www.youtube.com/watch?v=e35rYw6pF7A,540.0
+Krystyna Janda,OK,data\Krystyna_Janda\Krystyna_Janda_3.wav,https://www.youtube.com/watch?v=fufRIE4zBGQ,480.0
+Krystyna Janda,OK,data\Krystyna_Janda\Krystyna_Janda_4.wav,https://www.youtube.com/watch?v=fufRIE4zBGQ,270.0
+Krystyna Janda,OK,data_test\Krystyna_Janda\Krystyna_Janda_test.wav,https://www.youtube.com/watch?v=x9_LE4rEQkQ,570.0
+Małgorzata Kożuchowska,FAIL,brak wspólnego głosu (0.12)
+Danuta Stenka,FAIL,brak wspólnego głosu (0.11)
+Katarzyna Figura,FAIL,tylko 2 użytecznych filmów
+Zbigniew Boniek,FAIL,brak wspólnego głosu (0.05)
+Jakub Błaszczykowski,FAIL,brak wspólnego głosu (0.15)
+Kamil Stoch,OK,data\Kamil_Stoch\Kamil_Stoch_1.wav,https://www.youtube.com/watch?v=LQaxFztFMb0,150.0
+Kamil Stoch,OK,data\Kamil_Stoch\Kamil_Stoch_2.wav,https://www.youtube.com/watch?v=LQaxFztFMb0,350.0
+Kamil Stoch,OK,data\Kamil_Stoch\Kamil_Stoch_3.wav,https://www.youtube.com/watch?v=_CA9-tSlli8,430.0
+Kamil Stoch,OK,data\Kamil_Stoch\Kamil_Stoch_4.wav,https://www.youtube.com/watch?v=_CA9-tSlli8,230.0
+Kamil Stoch,OK,data_test\Kamil_Stoch\Kamil_Stoch_test.wav,https://www.youtube.com/watch?v=YNzEH_XU-1Q,30.0
+Mariusz Pudzianowski,FAIL,brak wspólnego głosu (0.37)
+Krzysztof Stanowski,FAIL,brak wspólnego głosu (0.14)
+Monika Olejnik,FAIL,brak wspólnego głosu (0.34)
+Anita Werner,FAIL,brak wspólnego głosu (0.14)
+Diana Rudnik,FAIL,tylko 1 źródeł
+Łukasz Jakóbiak,FAIL,brak wspólnego głosu (0.29)
+Żurnalista,FAIL,tylko 1 źródeł
+Przemek Górczyk,FAIL,tylko 0 źródeł
+Quebonafide,FAIL,brak wspólnego głosu (0.11)
+Mata,FAIL,brak wspólnego głosu (0.35)
+O.S.T.R.,FAIL,tylko 2 źródeł
+Krzysztof Zalewski,OK,data\Krzysztof_Zalewski\Krzysztof_Zalewski_1.wav,https://www.youtube.com/watch?v=mlWvXOe3FQk,90.0
+Krzysztof Zalewski,OK,data\Krzysztof_Zalewski\Krzysztof_Zalewski_2.wav,https://www.youtube.com/watch?v=mlWvXOe3FQk,0.0
+Krzysztof Zalewski,OK,data\Krzysztof_Zalewski\Krzysztof_Zalewski_3.wav,https://www.youtube.com/watch?v=G2xzV5JSv8o,530.0
+Krzysztof Zalewski,OK,data\Krzysztof_Zalewski\Krzysztof_Zalewski_4.wav,https://www.youtube.com/watch?v=G2xzV5JSv8o,450.0
+Krzysztof Zalewski,OK,data_test\Krzysztof_Zalewski\Krzysztof_Zalewski_test.wav,https://www.youtube.com/watch?v=Ck0MINwZHhA,410.0
+Meryl Streep,FAIL,brak wspólnego głosu (0.09)
+Morgan Freeman,OK,data\Morgan_Freeman\Morgan_Freeman_1.wav,https://www.youtube.com/watch?v=VFKlbYeXBQ8,220.0
+Morgan Freeman,OK,data\Morgan_Freeman\Morgan_Freeman_2.wav,https://www.youtube.com/watch?v=VFKlbYeXBQ8,440.0
+Morgan Freeman,OK,data\Morgan_Freeman\Morgan_Freeman_3.wav,https://www.youtube.com/watch?v=YQBYB39A_S4,175.0
+Morgan Freeman,OK,data\Morgan_Freeman\Morgan_Freeman_4.wav,https://www.youtube.com/watch?v=YQBYB39A_S4,375.0
+Morgan Freeman,OK,data_test\Morgan_Freeman\Morgan_Freeman_test.wav,https://www.youtube.com/watch?v=hmyrr3zW1hg,480.0
+Michał Żebrowski,FAIL,brak wspólnego głosu (0.25)
+Olaf Lubaszenko,OK,data\Olaf_Lubaszenko\Olaf_Lubaszenko_1.wav,https://www.youtube.com/watch?v=ONaZ4ageGsU,1060.0
+Olaf Lubaszenko,OK,data\Olaf_Lubaszenko\Olaf_Lubaszenko_2.wav,https://www.youtube.com/watch?v=ONaZ4ageGsU,1120.0
+Olaf Lubaszenko,OK,data\Olaf_Lubaszenko\Olaf_Lubaszenko_3.wav,https://www.youtube.com/watch?v=88wsarMz7jU,185.0
+Olaf Lubaszenko,OK,data\Olaf_Lubaszenko\Olaf_Lubaszenko_4.wav,https://www.youtube.com/watch?v=88wsarMz7jU,65.0
+Olaf Lubaszenko,OK,data_test\Olaf_Lubaszenko\Olaf_Lubaszenko_test.wav,https://www.youtube.com/watch?v=VU3P19FOrd8,790.0
+Tomasz Karolak,FAIL,brak wspólnego głosu (0.17)
+Artur Żmijewski,FAIL,brak wspólnego głosu (0.36)
+Małgorzata Kożuchowska,FAIL,brak wspólnego głosu (0.14)
+Danuta Stenka,FAIL,brak wspólnego głosu (0.14)
+Katarzyna Figura,FAIL,brak wspólnego głosu (0.29)
+Zbigniew Boniek,FAIL,brak wspólnego głosu (0.27)
+Jakub Błaszczykowski,OK,data\Jakub_Blaszczykowski\Jakub_Blaszczykowski_1.wav,https://www.youtube.com/watch?v=XSz7YoYD3eI,195.0
+Jakub Błaszczykowski,OK,data\Jakub_Blaszczykowski\Jakub_Blaszczykowski_2.wav,https://www.youtube.com/watch?v=XSz7YoYD3eI,490.0
+Jakub Błaszczykowski,OK,data\Jakub_Blaszczykowski\Jakub_Blaszczykowski_3.wav,https://www.youtube.com/watch?v=oNxYREyWBeo,370.0
+Jakub Błaszczykowski,OK,data\Jakub_Blaszczykowski\Jakub_Blaszczykowski_4.wav,https://www.youtube.com/watch?v=oNxYREyWBeo,55.0
+Jakub Błaszczykowski,OK,data_test\Jakub_Blaszczykowski\Jakub_Blaszczykowski_test.wav,https://www.youtube.com/watch?v=HdiJ_aEklrM,140.0
+Mariusz Pudzianowski,FAIL,brak wspólnego głosu (0.23)
+Krzysztof Stanowski,OK,data\Krzysztof_Stanowski\Krzysztof_Stanowski_1.wav,https://www.youtube.com/watch?v=XotPt05X3mY,1115.0
+Krzysztof Stanowski,OK,data\Krzysztof_Stanowski\Krzysztof_Stanowski_2.wav,https://www.youtube.com/watch?v=XotPt05X3mY,660.0
+Krzysztof Stanowski,OK,data\Krzysztof_Stanowski\Krzysztof_Stanowski_3.wav,https://www.youtube.com/watch?v=k120dEXSozg,1045.0
+Krzysztof Stanowski,OK,data\Krzysztof_Stanowski\Krzysztof_Stanowski_4.wav,https://www.youtube.com/watch?v=k120dEXSozg,690.0
+Krzysztof Stanowski,OK,data_test\Krzysztof_Stanowski\Krzysztof_Stanowski_test.wav,https://www.youtube.com/watch?v=j3doIOrx7JU,795.0
+Monika Olejnik,FAIL,brak wspólnego głosu (0.35)
+Anita Werner,FAIL,brak wspólnego głosu (0.18)
+Diana Rudnik,FAIL,tylko 2 źródeł
+Łukasz Jakóbiak,OK,data\Lukasz_Jakobiak\Lukasz_Jakobiak_1.wav,https://www.youtube.com/watch?v=Pf6PQxNTQvY,570.0
+Łukasz Jakóbiak,OK,data\Lukasz_Jakobiak\Lukasz_Jakobiak_2.wav,https://www.youtube.com/watch?v=Pf6PQxNTQvY,1170.0
+Łukasz Jakóbiak,OK,data\Lukasz_Jakobiak\Lukasz_Jakobiak_3.wav,https://www.youtube.com/watch?v=BWXm-xRuYBY,1090.0
+Łukasz Jakóbiak,OK,data\Lukasz_Jakobiak\Lukasz_Jakobiak_4.wav,https://www.youtube.com/watch?v=BWXm-xRuYBY,510.0
+Łukasz Jakóbiak,OK,data_test\Lukasz_Jakobiak\Lukasz_Jakobiak_test.wav,https://www.youtube.com/watch?v=oWP0cd7o_Sk,85.0
+Żurnalista,FAIL,tylko 1 źródeł
+Przemek Górczyk,FAIL,tylko 0 źródeł
+Quebonafide,FAIL,brak wspólnego głosu (0.15)
+Mata,FAIL,brak wspólnego głosu (0.36)
+O.S.T.R.,FAIL,tylko 2 użytecznych filmów

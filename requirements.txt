@@ -1,0 +1,8 @@
+yt-dlp
+torch
+torchaudio
+speechbrain
+silero-vad
+soundfile
+numpy
+unidecode
