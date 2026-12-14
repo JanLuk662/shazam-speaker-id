@@ -5,3 +5,6 @@ tmp/
 __pycache__/
 data_test/
 .idea/
+files.zip
+report.csv
+requirements.txt
