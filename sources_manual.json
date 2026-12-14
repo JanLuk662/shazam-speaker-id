@@ -1,7 +1,0 @@
-{
-  "_przyklad_Donald_Tusk": {
-    "A":    {"url": "https://www.youtube.com/watch?v=XXXX", "starts": [60, 140]},
-    "B":    {"url": "https://www.youtube.com/watch?v=YYYY", "starts": [30, 200]},
-    "test": {"url": "https://www.youtube.com/watch?v=ZZZZ", "starts": [90]}
-  }
-}
