@@ -4,7 +4,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Dane i baza
-REPO_DIR = PROJECT_ROOT / "shazam-speaker-id"
+REPO_DIR = PROJECT_ROOT
 DATA_DIR = REPO_DIR / "data"
 TEST_DATA_DIR = REPO_DIR / "data_test"
 DATABASE_PATH = REPO_DIR / "speaker_embeddings.npz"
