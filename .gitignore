@@ -8,3 +8,6 @@ data_test/
 files.zip
 report.csv
 requirements.txt
+*.py[cod]
+wespeaker_repo/
+pretrained_models/
